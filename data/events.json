@@ -22,16 +22,16 @@
   },
   {
    "deadlines": [
-    "2026-01-15",
-    "2026-04-30"
+    "2027-01-16",
+    "2027-04-20"
    ],
    "desc": "ACM Conference on Computer and Communications Security",
-   "end": "2026-11-19",
-   "link": "https://www.sigsac.org/ccs/CCS2026",
-   "name": "CCS 2026",
-   "place": "The Hague, The Netherlands",
+   "end": "2027-10-15",
+   "link": "https://www.sigsac.org/ccs/CCS2027/",
+   "name": "CCS 2027",
+   "place": "Atlanta, GA, USA",
    "source": "sec-deadlines",
-   "start": "2026-11-15",
+   "start": "2027-10-11",
    "tags": [
     "SEC",
     "PRIV",
@@ -3818,5 +3818,5 @@
    ]
   }
  ],
- "updated": "2026-12-01T02:07:21Z"
+ "updated": "2026-12-01T19:18:56Z"
 }
