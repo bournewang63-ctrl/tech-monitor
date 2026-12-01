@@ -143,12 +143,12 @@
     "2027-01-29"
    ],
    "desc": "IEEE Computer Security Foundations Symposium",
-   "end": null,
+   "end": "2027-09-17",
    "link": "https://www.ieee-security.org/TC/CSF2027/",
    "name": "CSF 2027",
    "place": "Tokyo, Japan",
    "source": "sec-deadlines",
-   "start": null,
+   "start": "2027-09-13",
    "tags": [
     "SEC",
     "PRIV",
@@ -1477,12 +1477,12 @@
     "2026-09-30"
    ],
    "desc": "IEEE Conference on Secure and Trustworthy Machine Learning",
-   "end": null,
+   "end": "2027-05-06",
    "link": "https://satml.org/",
    "name": "SaTML 2027",
    "place": "Reykjavik, Iceland",
    "source": "sec-deadlines",
-   "start": null,
+   "start": "2027-05-03",
    "tags": [
     "SEC",
     "PRIV",
@@ -3645,15 +3645,15 @@
   },
   {
    "deadlines": [
-    "2026-06-26"
+    "2027-02-28"
    ],
    "desc": "Workshop on Active Defense and Deception",
-   "end": "2026-09-18",
+   "end": "2027-07-09",
    "link": "https://adnd.work",
-   "name": "ADND 2026",
-   "place": "Rome, Italy",
+   "name": "ADND 2027",
+   "place": "Madrid, Spain",
    "source": "sec-deadlines",
-   "start": "2026-09-18",
+   "start": "2027-07-09",
    "tags": [
     "SEC",
     "SHOP",
@@ -3818,5 +3818,5 @@
    ]
   }
  ],
- "updated": "2026-11-30T11:37:20Z"
+ "updated": "2026-12-01T02:07:21Z"
 }
